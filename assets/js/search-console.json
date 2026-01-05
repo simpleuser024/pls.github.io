@@ -1,0 +1,13 @@
+{
+    "pageTitle": "Consoles",
+    "items": [
+        {
+            "type": "console",
+            "title": "PlayStation 5",
+            "link": "playstation.html#ps5",
+            "category": "PlayStation",
+            "brand": "Sony",
+            "price": "$499"
+        }
+    ]
+}

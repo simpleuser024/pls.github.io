@@ -1,0 +1,24 @@
+
+
+.back-home {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    color: #FFD37A;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 14px;
+    border: 1px solid rgba(212,165,82,0.5);
+    border-radius: 8px;
+    backdrop-filter: blur(8px);
+    background: rgba(0,0,0,0.5);
+    transition: 0.3s;
+    z-index: 10;
+  }
+  
+  .back-home:hover {
+    background: #D4A552;
+    color: #000;
+    box-shadow: 0 0 15px #D4A552;
+  }
+  
